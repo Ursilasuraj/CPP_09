@@ -1,3 +1,15 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: uvadakku <uvadakku@student.42.fr>          +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/15 15:41:24 by uvadakku          #+#    #+#              #
+#    Updated: 2026/12/15 15:45:09 by uvadakku         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
 CXX = c++
 
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98 -I includes
@@ -8,8 +20,7 @@ SRC_DIR = src
 OBJ_DIR = objs
 
 SRCS = main.cpp \
-		BitcoinExchange.cpp 
-	
+		BitcoinExchange.cpp
 
 OBJS = $(addprefix $(OBJ_DIR)/, $(SRCS:.cpp=.o))
 
