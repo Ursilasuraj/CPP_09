@@ -15,16 +15,20 @@
 int main(int argc, char *argv[])
 {
     if (argc != 2)
+    {
         std::cout << "Error: Wrong number of arguments "
-            << "Usage: " << argv[0] << "<expression>\n";
-    return 1;
+            << "Usage: " << argv[0] << " <expression>\n";
+        return 1;
+    }
 
     RPN rpn;
 
-    auto value = rpn.calculate(std::string(argv[1]));
-    if (!value.has_value())
+    double value;
+    if (!rpn.calculate(std::string(argv[1]), value))
+    {
         std::cout << "Error" << std::endl;
-    else
-        std::cout << value.value() << std::endl;
+        return 1;
+    }
+    std::cout << value << std::endl;
     return 0;
 }
